@@ -14,11 +14,16 @@
       }
     },
     "address": "https://sivivatu.github.io/fdroid/repo",
-    "timestamp": 1796749088000,
+    "timestamp": 1796822098000,
     "categories": {
       "Games": {
         "name": {
           "en-US": "Games"
+        }
+      },
+      "Sports & Health": {
+        "name": {
+          "en-US": "Sports & Health"
         }
       },
       "System": {
@@ -542,6 +547,74 @@
               },
               {
                 "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "io.github.sivivatu.padelpulse": {
+      "metadata": {
+        "added": 1796817440000,
+        "categories": [
+          "Sports & Health"
+        ],
+        "lastUpdated": 1796817440000,
+        "authorName": "Sivivatu",
+        "name": {
+          "en-US": "Padel Pulse Beta"
+        },
+        "summary": {
+          "en-US": "Padel match scoring with a Wear OS companion"
+        },
+        "description": {
+          "en-US": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist; the watch app is a separate signed download (see the\ninstall page) because F-Droid has no Wear OS client.\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nThis is an early beta in a developer-operated F-Droid repository.\n"
+        },
+        "preferredSigner": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
+      },
+      "versions": {
+        "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774": {
+          "added": 1796817440000,
+          "file": {
+            "name": "/io.github.sivivatu.padelpulse_1.apk",
+            "sha256": "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774",
+            "size": 28799994
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0-beta.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
           }

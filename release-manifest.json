@@ -94,5 +94,13 @@
     "apkName": "io.github.sivivatu.batterymonitor_6.apk",
     "sha256": "c92add54be10cf1386ce7b146ef9566c4587ed17f370cae561e922aacb0a0489",
     "addedAt": 1793976677
+  },
+  {
+    "package": "io.github.sivivatu.padelpulse",
+    "versionCode": 1,
+    "versionName": "0.1.0-beta.1",
+    "apkName": "io.github.sivivatu.padelpulse_1.apk",
+    "sha256": "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774",
+    "addedAt": 1796817440
   }
 ]

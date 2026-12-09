@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796749088000,
+    "timestamp": 1796822098000,
     "version": 20002,
     "name": "Sivivatu Apps",
     "icon": "icon.png",
@@ -29,6 +29,21 @@
       "added": 1793312484000,
       "packageName": "io.github.sivivatu.batterymonitor",
       "lastUpdated": 1793976677000
+    },
+    {
+      "authorName": "Sivivatu",
+      "categories": [
+        "Sports & Health"
+      ],
+      "suggestedVersionName": "0.1.0-beta.1",
+      "suggestedVersionCode": "1",
+      "description": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist; the watch app is a separate signed download (see the\ninstall page) because F-Droid has no Wear OS client.\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nThis is an early beta in a developer-operated F-Droid repository.\n",
+      "license": "Unknown",
+      "name": "Padel Pulse Beta",
+      "summary": "Padel match scoring with a Wear OS companion",
+      "added": 1796817440000,
+      "packageName": "io.github.sivivatu.padelpulse",
+      "lastUpdated": 1796817440000
     },
     {
       "authorName": "Eric",
@@ -494,6 +509,51 @@
           ]
         ],
         "versionCode": 2,
+        "versionName": "0.1.0-beta.1"
+      }
+    ],
+    "io.github.sivivatu.padelpulse": [
+      {
+        "added": 1796817440000,
+        "apkName": "io.github.sivivatu.padelpulse_1.apk",
+        "hash": "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "io.github.sivivatu.padelpulse",
+        "sig": "5c25fe801663a3d148be9245ab694f13",
+        "signer": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c",
+        "size": 28799994,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 1,
         "versionName": "0.1.0-beta.1"
       }
     ]
