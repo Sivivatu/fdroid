@@ -14,7 +14,7 @@
       }
     },
     "address": "https://sivivatu.github.io/fdroid/repo",
-    "timestamp": 1796843462000,
+    "timestamp": 1796853337000,
     "categories": {
       "Games": {
         "name": {
@@ -559,7 +559,7 @@
         "categories": [
           "Sports & Health"
         ],
-        "lastUpdated": 1796817440000,
+        "lastUpdated": 1796853168000,
         "webSite": "https://github.com/Sivivatu/padel-pulse-beta#readme",
         "authorName": "Sivivatu",
         "name": {
@@ -574,6 +574,52 @@
         "preferredSigner": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
       },
       "versions": {
+        "7854e6a7306986f02a7f79084c5cf00a15588517b894838cfef887ae67fe8457": {
+          "added": 1796853168000,
+          "file": {
+            "name": "/io.github.sivivatu.padelpulse_2.apk",
+            "sha256": "7854e6a7306986f02a7f79084c5cf00a15588517b894838cfef887ae67fe8457",
+            "size": 28828666
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0-beta.2",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774": {
           "added": 1796817440000,
           "file": {
