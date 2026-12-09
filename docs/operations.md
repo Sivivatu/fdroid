@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | Battery Monitor Beta | `io.github.sivivatu.batterymonitor` | https://sivivatu.github.io/battery-monitor/fdroid/beta/repo |
 | Wilderguard Beta | `com.wilderguard.game.beta` | https://sivivatu.github.io/wilderguard-beta/fdroid/repo |
+| Padel Pulse Beta | `io.github.sivivatu.padelpulse` | https://sivivatu.github.io/padel-pulse-beta/fdroid/repo |
 
 App source repositories and release tooling remain independent. The public
 `wilderguard-beta` repository contains publication output; its presence is not

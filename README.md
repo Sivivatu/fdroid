@@ -1,6 +1,6 @@
 # Sivivatu Apps — shared F-Droid repository
 
-**Add both apps with one subscription:** https://sivivatu.github.io/fdroid/
+**Add every app with one subscription:** https://sivivatu.github.io/fdroid/
 
 In F-Droid → Settings → Repositories → Add, paste:
 
@@ -8,8 +8,8 @@ In F-Droid → Settings → Repositories → Add, paste:
 https://sivivatu.github.io/fdroid/repo?fingerprint=133465E78E767C9691C06786F8C286144EF43CBF5A2565D0285AB4CBFB072A1B
 ```
 
-This developer-operated feed contains **Battery Monitor Beta** and
-**Wilderguard Beta**. It is separate from the default f-droid.org catalogue.
+This developer-operated feed contains **Battery Monitor Beta**,
+**Wilderguard Beta** and **Padel Pulse Beta**. It is separate from the default f-droid.org catalogue.
 Original app signing certificates and APK bytes are preserved, allowing updates
 to existing installations. Users must add this new URL explicitly. Existing
 single-app feed URLs remain available and do not migrate subscriptions automatically.
