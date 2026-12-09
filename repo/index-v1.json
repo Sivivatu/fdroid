@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796822098000,
+    "timestamp": 1796823536000,
     "version": 20002,
     "name": "Sivivatu Apps",
     "icon": "icon.png",
@@ -37,10 +37,11 @@
       ],
       "suggestedVersionName": "0.1.0-beta.1",
       "suggestedVersionCode": "1",
-      "description": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist; the watch app is a separate signed download (see the\ninstall page) because F-Droid has no Wear OS client.\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nThis is an early beta in a developer-operated F-Droid repository.\n",
+      "description": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist.\n\nWatch app: F-Droid has no Wear OS client, so the watch app is a separate\nsigned download that you push from your phone with Wear Installer 2 (no\ncomputer needed). Step-by-step setup instructions:\nhttps://github.com/Sivivatu/padel-pulse-beta#2-install-the-watch-app-from-your-phone\n\nWatch APK download: https://sivivatu.github.io/padel-pulse-beta/\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nThis is an early beta in a developer-operated F-Droid repository.\n",
       "license": "Unknown",
       "name": "Padel Pulse Beta",
       "summary": "Padel match scoring with a Wear OS companion",
+      "webSite": "https://github.com/Sivivatu/padel-pulse-beta#readme",
       "added": 1796817440000,
       "packageName": "io.github.sivivatu.padelpulse",
       "lastUpdated": 1796817440000
