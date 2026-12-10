@@ -14,7 +14,7 @@
       }
     },
     "address": "https://sivivatu.github.io/fdroid/repo",
-    "timestamp": 1796853337000,
+    "timestamp": 1796902137000,
     "categories": {
       "Games": {
         "name": {
@@ -559,7 +559,7 @@
         "categories": [
           "Sports & Health"
         ],
-        "lastUpdated": 1796853168000,
+        "lastUpdated": 1796901924000,
         "webSite": "https://github.com/Sivivatu/padel-pulse-beta#readme",
         "authorName": "Sivivatu",
         "name": {
@@ -569,11 +569,57 @@
           "en-US": "Padel match scoring with a Wear OS companion"
         },
         "description": {
-          "en-US": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist.\n\nWatch app: F-Droid has no Wear OS client, so the watch app is a separate\nsigned download that you push from your phone with Wear Installer 2 (no\ncomputer needed). Step-by-step setup instructions:\nhttps://github.com/Sivivatu/padel-pulse-beta#2-install-the-watch-app-from-your-phone\n\nWatch APK download: https://sivivatu.github.io/padel-pulse-beta/\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nThis is an early beta in a developer-operated F-Droid repository.\n"
+          "en-US": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist.\n\nWatch app: F-Droid has no Wear OS client, so the watch app is a separate\nsigned download that you push from your phone with Wear Installer 2 (no\ncomputer needed). Step-by-step setup instructions:\nhttps://github.com/Sivivatu/padel-pulse-beta#2-install-the-watch-app-from-your-phone\n\nWatch APK download: https://sivivatu.github.io/padel-pulse-beta/\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nAnonymous usage data and crash reports are off by default. You can turn\nthem on from the dashboard. They never include player names.\n\nThis is an early beta in a developer-operated F-Droid repository.\n"
         },
         "preferredSigner": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
       },
       "versions": {
+        "be56054c60609116119c7291701df29530e8370208de981f6645ba82ff82c6ce": {
+          "added": 1796901924000,
+          "file": {
+            "name": "/io.github.sivivatu.padelpulse_3.apk",
+            "sha256": "be56054c60609116119c7291701df29530e8370208de981f6645ba82ff82c6ce",
+            "size": 29651962
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0-beta.3",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "7854e6a7306986f02a7f79084c5cf00a15588517b894838cfef887ae67fe8457": {
           "added": 1796853168000,
           "file": {
