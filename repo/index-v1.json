@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796902339000,
+    "timestamp": 1796915876000,
     "version": 20002,
     "name": "Sivivatu Apps",
     "icon": "icon.png",
@@ -35,8 +35,8 @@
       "categories": [
         "Sports & Health"
       ],
-      "suggestedVersionName": "0.1.0-beta.3",
-      "suggestedVersionCode": "3",
+      "suggestedVersionName": "0.1.0-beta.4",
+      "suggestedVersionCode": "4",
       "description": "Score padel matches point by point on your phone, with games, sets and\ntie-breaks handled for you. Pair the optional Wear OS companion to score\nfrom your wrist.\n\nWatch app: F-Droid has no Wear OS client, so the watch app is a separate\nsigned download that you push from your phone with Wear Installer 2 (no\ncomputer needed). Step-by-step setup instructions:\nhttps://github.com/Sivivatu/padel-pulse-beta#2-install-the-watch-app-from-your-phone\n\nWatch APK download: https://sivivatu.github.io/padel-pulse-beta/\n\nPhone-to-watch sync uses the Google Play services Wearable Data Layer, so\nthe watch companion needs Google Play services on the phone.\n\nAnonymous usage data and crash reports are off by default. You can turn\nthem on from the dashboard. They never include player names.\n\nThis is an early beta in a developer-operated F-Droid repository.\n",
       "license": "Unknown",
       "name": "Padel Pulse Beta",
@@ -44,7 +44,7 @@
       "webSite": "https://github.com/Sivivatu/padel-pulse-beta#readme",
       "added": 1796817440000,
       "packageName": "io.github.sivivatu.padelpulse",
-      "lastUpdated": 1796901924000
+      "lastUpdated": 1796915652000
     },
     {
       "authorName": "Eric",
@@ -514,6 +514,49 @@
       }
     ],
     "io.github.sivivatu.padelpulse": [
+      {
+        "added": 1796915652000,
+        "apkName": "io.github.sivivatu.padelpulse_4.apk",
+        "hash": "62f6c53b437e05158cc61d59f6e6aac69bb672586e07478d44fd4a133ab5aecb",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "io.github.sivivatu.padelpulse",
+        "sig": "5c25fe801663a3d148be9245ab694f13",
+        "signer": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c",
+        "size": 29651962,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "0.1.0-beta.4"
+      },
       {
         "added": 1796901924000,
         "apkName": "io.github.sivivatu.padelpulse_3.apk",
