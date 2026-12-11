@@ -126,5 +126,13 @@
     "apkName": "io.github.sivivatu.padelpulse_4.apk",
     "sha256": "62f6c53b437e05158cc61d59f6e6aac69bb672586e07478d44fd4a133ab5aecb",
     "addedAt": 1796915652
+  },
+  {
+    "package": "io.github.sivivatu.padelpulse",
+    "versionCode": 5,
+    "versionName": "0.1.0-beta.5",
+    "apkName": "io.github.sivivatu.padelpulse_5.apk",
+    "sha256": "b4e98b544f40d770ca1814f1e801ade540bb92ecd232babe1733ff711334a9d9",
+    "addedAt": 1797010096
   }
 ]

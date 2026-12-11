@@ -14,7 +14,7 @@
       }
     },
     "address": "https://sivivatu.github.io/fdroid/repo",
-    "timestamp": 1796936728000,
+    "timestamp": 1797010756000,
     "categories": {
       "Games": {
         "name": {
@@ -559,7 +559,7 @@
         "categories": [
           "Sports & Health"
         ],
-        "lastUpdated": 1796915652000,
+        "lastUpdated": 1797010096000,
         "webSite": "https://github.com/Sivivatu/padel-pulse-beta#readme",
         "authorName": "Sivivatu",
         "name": {
@@ -574,6 +574,55 @@
         "preferredSigner": "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
       },
       "versions": {
+        "b4e98b544f40d770ca1814f1e801ade540bb92ecd232babe1733ff711334a9d9": {
+          "added": 1797010096000,
+          "file": {
+            "name": "/io.github.sivivatu.padelpulse_5.apk",
+            "sha256": "b4e98b544f40d770ca1814f1e801ade540bb92ecd232babe1733ff711334a9d9",
+            "size": 29692922
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0-beta.5",
+            "versionCode": 5,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b116b78bbef59385fe0c76261a2f2f0d13e366ea947ecaa7ca26c4a25d44d66c"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"
+              }
+            ]
+          }
+        },
         "62f6c53b437e05158cc61d59f6e6aac69bb672586e07478d44fd4a133ab5aecb": {
           "added": 1796915652000,
           "file": {
